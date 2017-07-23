@@ -1,0 +1,1 @@
+Open SFA is an open source Sales Force Automation system.
